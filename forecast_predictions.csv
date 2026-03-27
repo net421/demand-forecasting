@@ -1,0 +1,7 @@
+month,demand,pred_moving_avg,pred_linear_reg,pred_random_forest,error_rf_pct
+Jul 2024,449,363,410,368,18.04
+Aug 2024,381,374,357,363,4.72
+Sep 2024,361,377,318,363,0.55
+Oct 2024,328,371,308,344,4.88
+Nov 2024,338,374,312,349,3.25
+Dec 2024,334,374,322,351,5.09

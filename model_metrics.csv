@@ -1,0 +1,4 @@
+Model,MAE,RMSE,MAPE,R²
+Moving Average,38.0,45.5,10.19,-0.198
+Linear Regression,27.3,29.3,7.38,0.503
+Random Forest,24.2,35.5,6.09,0.273
